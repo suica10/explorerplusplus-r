@@ -26,8 +26,8 @@ Claude 席の停止を受けて、本家 Explorer++ の全機能を小さな自�
 | A2 | settings — 設定ストア（INI形式、EXPLORERPP_CONFIG対応、原子セーブ） | spec-settings.md | — | Neon |
 | A3 | session — セッション復元（タブ/履歴/窓状態、版数付き） | spec-session.md | A2 | Hydrogen |
 | A4 | cmdline — コマンドライン解析（パス複数、--select、新規窓） | spec-cmdline.md | — | Hydrogen |
-| A5 | icons — シェルアイコン＋オーバーレイ＋システムイメージリスト供給 | ⬜ (P2から分離して単独化) | P2 | Neon |
-| A6 | ci — WindowsビルドCI＋リリース（NoBeggingCal型） | ⬜ | 全体 | Hydrogen |
+| A5 | icons — シェルアイコン＋オーバーレイ＋システムイメージリスト供給 | spec-icons.md | P2 | Neon |
+| A6 | ci — WindowsビルドCI＋リリース（NoBeggingCal型） | spec-ci.md | 全体 | Hydrogen |
 
 ## M2 拡張（サムネ本線）
 

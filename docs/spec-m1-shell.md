@@ -95,3 +95,12 @@ context menus, file operations, change notifications, thumbnails
 - Listing `C:\Windows` returns the same item set as Explorer++ (names,
   folder flags) and completes without errors on a folder containing
   junctions, zero-byte files and very long names.
+
+## Clarification (2026-12-07, confirmed interpretation)
+
+`Include` is a **category selection** set: the caller names the categories
+to include (Files / Folders / Hidden / System). If the caller specifies
+neither (empty set), **all categories are included**. This reading was
+raised as a question by the implementer during the first implementation
+and is confirmed correct by the spec side; the original text was
+ambiguous on this point.

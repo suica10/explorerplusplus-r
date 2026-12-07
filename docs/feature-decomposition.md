@@ -33,9 +33,9 @@ Claude 席の停止を受けて、本家 Explorer++ の全機能を小さな自�
 
 | # | ピース | 仕様 | 依存 | ティア |
 |---|--------|------|------|--------|
-| B1 | rawthumb-cr3 — CR3 (ISO-BMFF) 埋め込み抽出 | ⬜ | P1 | Neon |
-| B2 | thumbs-large — 大/特大サムネサイズ対応（本家 3edb0b1） | ⬜ (P3改訂) | P3 | Hydrogen |
-| B3 | preview — プレビュー表示窓（埋め込みJPEGの実サイズ表示） | ⬜ | P1,P3 | Hydrogen |
+| B1 | rawthumb-cr3 — CR3 (ISO-BMFF) 埋め込み抽出 | spec-rawthumb-cr3.md | P1 | Neon |
+| B2 | thumbs-large — 大/特大サムネサイズ対応（本家 3edb0b1） | spec-thumbs-large.md | P3 | Hydrogen |
+| B3 | preview — プレビュー表示窓（埋め込みJPEGの実サイズ表示） | spec-preview.md | P1,P3 | Hydrogen |
 
 ## M3（タブと操作の完成）
 

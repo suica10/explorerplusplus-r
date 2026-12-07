@@ -110,3 +110,12 @@ eviction selection on synthetic file lists.
 - Batch build on Windows with the rest of the crate.
 - 500 RAF files (GFX) in one folder: all thumbnails produced via
   EmbeddedJpeg, second run served from cache with zero re-extraction.
+
+## Clarification (2026-12-07, confirmed)
+
+On a cache hit, `ThumbSource` is `Cached` (a dedicated variant — add it
+to the enum). The sidecar-file approach is NOT used: the cache holds no
+second file per entry. `width` / `height` on a cache hit are filled by
+parsing the SOF segment of the cached JPEG itself; this is exact and is
+the formal behaviour (it matches the implementer's provisional choice,
+now adopted).

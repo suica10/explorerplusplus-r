@@ -55,22 +55,22 @@ Claude 席の停止を受けて、本家 Explorer++ の全機能を小さな自�
 
 | # | ピース | 仕様 | 依存 | ティア |
 |---|--------|------|------|--------|
-| D1 | bookmarks — ブックマークモデル/保存/ツールバー＋ドロップダウン | ⬜ | A2 | Hydrogen |
-| D2 | history — 全体履歴＋頻出場所メニュー（Goメニュー） | ⬜ | A3 | Hydrogen |
-| D3 | filter — ワイルドカードフィルタ＋カラールール | ⬜ | P4 | Hydrogen |
-| D4 | search — フォルダ内検索＋検索タブ | ⬜ | P2,P4 | Neon |
-| D5 | special — 特殊フォルダ/仮想フォルダへの貼り付け等の汎用化 | ⬜ | P5 | Neon |
+| D1 | bookmarks — ブックマークモデル/保存/ツールバー＋ドロップダウン | spec-bookmarks.md | A2 | Hydrogen |
+| D2 | history — 全体履歴＋頻出場所メニュー（Goメニュー） | spec-history.md | A3 | Hydrogen |
+| D3 | filter — ワイルドカードフィルタ＋カラールール | spec-filter.md | P4 | Hydrogen |
+| D4 | search — フォルダ内検索＋検索タブ | spec-search.md | P2,P4 | Neon |
+| D5 | special — 特殊フォルダ/仮想フォルダへの貼り付け等の汎用化 | spec-special.md | P5 | Neon |
 
 ## 見た目と仕上げ
 
 | # | ピース | 仕様 | 依存 | ティア |
 |---|--------|------|------|--------|
-| E1 | darkmode — ダークモード＋フォント/ズーム（Ctrl+±） | ⬜ | P4 | Hydrogen |
-| E2 | options — オプション画面（一般/表示/ファイル/詳細/既定） | ⬜ | A2,P4 | Hydrogen |
-| E3 | dialogs — 一括リネームUI/フィルタ/結合・分割・完全削除/アプリ編集/About | ⬜ | C4,D3 | Hydrogen |
-| E4 | i18n — 文字列テーブル＋日本語訳 | ⬜ | 全UI | Hydrogen |
-| E5 | shell-integration — 既定のファイルマネージャ登録等 | ⬜ | A4 | Neon |
-| E6 | filetools — ファイル結合/分割/完全削除（DestroyFiles相当） | ⬜ | P5 | Neon |
+| E1 | darkmode — ダークモード＋フォント/ズーム（Ctrl+±） | spec-darkmode.md | P4 | Hydrogen |
+| E2 | options — オプション画面（一般/表示/ファイル/詳細/既定） | spec-options.md | A2,P4 | Hydrogen |
+| E3 | dialogs — 一括リネームUI/フィルタ/結合・分割・完全削除/アプリ編集/About | spec-dialogs.md | C4,D3 | Hydrogen |
+| E4 | i18n — 文字列テーブル＋日本語訳 | spec-i18n.md | 全UI | Hydrogen |
+| E5 | shell-integration — 既定のファイルマネージャ登録等 | spec-shell-integration.md | A4 | Neon |
+| E6 | filetools — ファイル結合/分割/完全削除（DestroyFiles相当） | spec-filetools.md | P5 | Neon |
 
 ## 後回し確定
 

@@ -41,15 +41,15 @@ Claude 席の停止を受けて、本家 Explorer++ の全機能を小さな自�
 
 | # | ピース | 仕様 | 依存 | ティア |
 |---|--------|------|------|--------|
-| C1 | tree — 左ツリーペイン（独自実装、本家の完成は待たない） | ⬜ | P2,A5 | Neon |
-| C2 | addressbar — 編集/補完/ドロップ対応の本実装 | ⬜ | P4 | Neon |
-| C3 | dnd — ドラッグ&ドロップ（非フォルダへのドロップ、修飾キー制御） | ⬜ | P5 | Neon |
-| C4 | rename — インラインリネーム＋一括リネーム（/N連番・/L・/U、本家4084bd3） | ⬜ | P4,P5 | Neon |
-| C5 | newitem — 新規作成メニュー＋プロパティ表示＋ドライブのリネーム | ⬜ | P5 | Hydrogen |
-| C6 | tabs-advanced — 閉じるボタン/複製/ロック/カスタム名/タブ検索ダイアログ | ⬜ | P4,A3 | Hydrogen |
-| C7 | menus — メニューバー/ツールバー/アクセラレータ一式 | ⬜ | P4 | Hydrogen |
-| C8 | view — 列設定/ソート/グループ化/列自動サイズ | ⬜ | P4 | Neon |
-| C9 | multiwindow — 複数ウィンドウ＋起動時フォルダセット指定 | ⬜ | P4,A3,A4 | Hydrogen |
+| C1 | tree — 左ツリーペイン（独自実装、本家の完成は待たない） | spec-tree.md | P2,A5 | Neon |
+| C2 | addressbar — 編集/補完/ドロップ対応の本実装 | spec-addressbar.md | P4 | Neon |
+| C3 | dnd — ドラッグ&ドロップ（非フォルダへのドロップ、修飾キー制御） | spec-dnd.md | P5 | Neon |
+| C4 | rename — インラインリネーム＋一括リネーム（/N連番・/L・/U、本家4084bd3） | spec-rename.md | P4,P5 | Neon |
+| C5 | newitem — 新規作成メニュー＋プロパティ表示＋ドライブのリネーム | spec-newitem.md | P5 | Hydrogen |
+| C6 | tabs-advanced — 閉じるボタン/複製/ロック/カスタム名/タブ検索ダイアログ | spec-tabs-advanced.md | P4,A3 | Hydrogen |
+| C7 | menus — メニューバー/ツールバー/アクセラレータ一式 | spec-menus.md | P4 | Hydrogen |
+| C8 | view — 列設定/ソート/グループ化/列自動サイズ | spec-view.md | P4 | Neon |
+| C9 | multiwindow — 複数ウィンドウ＋起動時フォルダセット指定 | spec-multiwindow.md | P4,A3,A4 | Hydrogen |
 
 ## core 機能群
 

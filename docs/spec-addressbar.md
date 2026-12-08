@@ -87,15 +87,21 @@ impl AddressBar {
   shared helpers in spec-dnd.md (`fileops::dnd::register_drop_target`
   with this bar's own callback); if they are not yet present,
   implement a minimal IDropTarget here and note it for later
-  deduplication. Drop behaviour (matches upstream cebeb2d):
-  - dropped folder → `Navigate` to it;
-  - dropped file → `NavigateAndSelect` (parent opens, file selected);
+  deduplication. Drop behaviour (**corrected 2026-12-09** — an
+  earlier draft of this section said drops navigate; that was wrong):
+  - The bar represents the **current folder**; dropping files/folders
+    onto it is a drop **onto that folder**, with Explorer breadcrumb
+    semantics: the drop is routed through the `fileops::dnd`
+    copy/move path (modifier keys choose copy/move/link as in
+    spec-dnd.md). **No navigation ever happens on a drop** — the
+    view does not change folders.
   - dropped text (CF_UNICODETEXT) → replace the edit text with it,
     focus the edit, select all; no navigation until Enter;
-  - multiple items: only the first is acted on; other formats
-    (bitmaps, unknown) are refused with DROPEFFECT_NONE. DragOver
-    reports DROPEFFECT_LINK for accepted cases; the bar itself
-    never copies or moves anything.
+  - other formats (bitmaps, unknown) are refused with
+    DROPEFFECT_NONE. DragOver reports the effect the dnd path
+    computes (copy/move/link), never a bare DROPEFFECT_LINK.
+  (Typed/Enter navigation and `NavigateAndSelect` for a file path
+  entered as text are unaffected — they are not drops.)
 - Icon: the ComboBoxEx item image is the current folder's icon
   (`shell::icons::icon_for`), updated in `set_path`.
 

@@ -70,8 +70,16 @@ drives the core with a progress callback that updates a progress bar + current-f
 text on the dialog (core runs on a worker thread; progress arrives via a posted window
 message — the UI thread never blocks).
 
-- **Merge**: list of input files in order (Move Up/Down to reorder), output file name edit
-(default: first file's stem), Merge button.
+- **Merge**: restores a file previously produced by Split — the core
+  (`filetools::merge`, spec-filetools.md) is **manifest-based, not a
+  generic concatenation** (**corrected 2026-12-09** — an earlier
+  draft described free-form concatenation; the core's manifest
+  design is authoritative). The dialog takes the split manifest (or
+  any one part file, from which the manifest is located), lists the
+  parts **in manifest order** with per-part presence/hash status,
+  shows the original file name as the (read-only) output name, and
+  enables Merge only when all parts verify. No reordering, no
+  arbitrary file list.
 - **Split**: one input file (the single selected item), part size edit (number + unit combo:
 KB / MB / GB), output folder = the file's folder (shown, not editable), Split button.
 - **Destroy**: list of files to permanently overwrite and delete. This is the one

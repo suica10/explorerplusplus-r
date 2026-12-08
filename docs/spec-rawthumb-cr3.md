@@ -49,9 +49,11 @@ must return the same range this function returns for a CR3 file.
   bounds-checked against the file length; a truncated or inconsistent
   box ends the walk (return what was found so far, or None).
 - `sniff` returns `Cr3` when the file starts with a box of type
-  `ftyp` whose major brand is `crx` (bytes 8..12 of the file are
-  `ftyp`, bytes 12..16 are `crx`). Otherwise fall through to the
-  existing RAF/TIFF sniffing.
+  `ftyp` whose major brand is `crx`. ISO-BMFF layout: bytes 0..4 are
+  the box size, so `ftyp` is at bytes 4..8 and the major brand `crx`
+  at bytes 8..12. (An earlier draft of this spec wrote 8..12 /
+  12..16 — off by 4; the implementation correctly used the standard
+  layout.) Otherwise fall through to the existing RAF/TIFF sniffing.
 - `uuid` boxes (extended type) are skipped, never parsed.
 
 ### Primary route — sample tables in `moov`

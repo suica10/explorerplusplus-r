@@ -83,8 +83,11 @@ pub fn image_size(large: bool, jumbo: bool) -> (i32, i32);
   FILE_ATTRIBUTE_DIRECTORY / FILE_ATTRIBUTE_NORMAL accordingly).
   Generic indices must come from a real SHGetFileInfo call with
   SHGFI_USEFILEATTRIBUTES, never hard-coded numbers.
-- `system_image_list`: SHGetImageList with SHIL_SMALL (0), SHIL_LARGE
-  (1) or SHIL_JUMBO (4). Return the handle as `isize`. On failure
+- `system_image_list`: SHGetImageList with SHIL_LARGE (0), SHIL_SMALL
+  (1) or SHIL_JUMBO (4) — these are the SDK values (SHIL_LARGE=0,
+  SHIL_SMALL=1; an earlier draft of this spec had them swapped, the
+  implementation correctly used the SDK values). Return the handle
+  as `isize`. On failure
   propagate the error (the UI can fall back to icons-only mode).
 - `image_size`: ImageList_GetIconSize on the corresponding list;
   on failure return the documented defaults (16 / 32 / 256).

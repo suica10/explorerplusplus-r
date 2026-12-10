@@ -72,6 +72,19 @@ Claude 席の停止を受けて、本家 Explorer++ の全機能を小さな自�
 | E5 | shell-integration — 既定のファイルマネージャ登録等 | spec-shell-integration.md | A4 | Neon |
 | E6 | filetools — ファイル結合/分割/完全削除（DestroyFiles相当） | spec-filetools.md | P5 | Neon |
 
+## Fバッチ: 本家とのギャップ解消（2026-12-10、実機並走比較から）
+
+詳細は docs/gap-list-2026-12-10.md。部品はあるが本体ウィンドウが抱えていない統合ギャップが中心。
+
+| # | ピース | 仕様 |
+|---|--------|------|
+| F1 | window-chrome — メインウィンドウのレイアウト/ホスティング（ツールバー・ツリー・各バーの受け皿） | spec-window-chrome.md |
+| F2 | bookmarks-ui — ブックマークのメニュー/バー/追加・整理ダイアログ | spec-bookmarks-ui.md |
+| F3 | menus-full — 選択/操作/ウィンドウ メニューの追加 | spec-menus-full.md |
+| F4 | drives-bar — ドライブ文字バー | spec-drives-bar.md |
+| F5 | statusbar-full — ステータスバー（選択合計/空き容量）＋情報ストリップ | spec-statusbar-full.md |
+| F6 | icons-perfile — ファイル毎アイコンの是正（zip/exe/lnk） | spec-icons-perfile.md |
+
 ## 後回し確定
 
 - プラグインAPI互換 — ⏸ 対象外（本家チェックリスト未解決の問い #4 のまま）
